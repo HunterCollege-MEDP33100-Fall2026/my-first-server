@@ -1,18 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My First Server</title>
-    <style>
-        /* Your CSS goes here */
-    </style>
+
+
+
 </head>
+
 <body>
-    <!-- Your HTML goes here -->
-    
-    <script>
-        // Your javascript code (optional)
-    </script>
+    <h1>Hello World!</h1>
+    <p>My first Node.js webpage is working!</p>
+
 </body>
+
 </html>
+
+<button onclick="showPlant()">Click Me!</button>
+
+
+<div id="plant" style="display: none;">
+
+    <style>
+        body {
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+            text-align: center;
+
+        }
+
+        h1 {
+            color: darkgreen;
+            font-size: 40px;
+            font-family: "Crafty Girls", cursive;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        h2 {
+            color: darkgreen;
+            font-size: 40px;
+            font-family: "Crafty Girls", cursive;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        p {
+            color: green;
+            font-size: 20px;
+            font-family: "Crafty Girls", cursive;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        button {
+            color: black;
+            font-size: 20px;
+            padding: 10px 15px;
+            font-family: "Crafty Girls", cursive;
+            font-style: normal;
+            background-color: rgb(250, 250, 98)
+        }
+    </style>
+
+    <img src="plantz.gif" alt="Happy Plant Dancing" width="300" height="300">
+
+    <script>
+        function showPlant() {
+            document.getElementById("plant").style.display = "block";
+        }
+    </script>
+
+    <h2>Look! A Growing Plant! Spring is coming!</h2>
